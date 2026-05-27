@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Web Nghe Nhạc Tương Tác</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="player">
+      <h2 id="title">Chọn bài để phát</h2>
+      <p id="artist">Artist</p>
+
+      <div class="wave" id="wave">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <audio id="audio"></audio>
+
+      <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+      </div>
+
+      <div class="progress">
+        <span id="current">0:00</span>
+        <input type="range" id="progress" value="0" max="100" />
+        <span id="duration">0:00</span>
+      </div>
+
+      <div class="volume">
+        🔊
+        <input type="range" id="volume" min="0" max="1" step="0.1" value="1" />
+      </div>
+
+      <div class="playlist" id="playlist"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
